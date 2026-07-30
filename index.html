@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Image Generator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Card -->
+        <div class="card">
+
+            <!-- Header -->
+            <div class="header">
+
+                <div class="logo">
+
+                    <div class="logo-box">
+                        <i class="fa-regular fa-image"></i>
+                    </div>
+
+                    <div class="badge">
+                        <i class="fa-solid fa-sparkles"></i>
+                        Powered by AI
+                    </div>
+
+                </div>
+
+                <h1>
+                    <span>AI Image</span>
+                    <span class="gradient">Generator</span>
+                </h1>
+
+                <p>
+                    Create stunning AI images from your imagination
+                </p>
+
+            </div>
+
+            <!-- Prompt -->
+            <div class="prompt-section">
+
+                <div class="label-row">
+
+                    <label>
+                        Describe your image
+                    </label>
+
+                    <span>0 / 1000</span>
+
+                </div>
+
+                <textarea id="prompt"
+                    placeholder="Describe the image you want to generate..."></textarea>
+
+            </div>
+
+            <!-- Controls -->
+
+            <div class="controls">
+
+                <!-- Image Size -->
+
+                <div class="input-box">
+
+                    <label>
+                        <i class="fa-solid fa-expand"></i>
+                        Image Size
+                    </label>
+
+                    <select>
+
+                        <option>512 x 512 (Square)</option>
+
+                        <option>768 x 768</option>
+
+                        <option>1024 x 1024</option>
+
+                        <option>1024 x 768</option>
+
+                        <option>768 x 1024</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Number -->
+
+                <div class="input-box">
+
+                    <label>
+
+                        <i class="fa-solid fa-layer-group"></i>
+
+                        Number of Images
+
+                    </label>
+
+                    <select>
+
+                        <option>1 Image</option>
+
+                        <option>2 Images</option>
+
+                        <option>3 Images</option>
+
+                        <option>4 Images</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <button class="generate-btn" id="generateBtn" >
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    Generate Image
+
+                </button>
+
+                <button class="clear-btn">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Clear All
+
+                </button>
+
+            </div>
+            <!-- Generated Images -->
+                  <div class="image-gallery"></div>
+
+            <!-- Footer -->
+
+            <div class="footer">
+
+                <p>
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Your prompts are secure and private.
+
+                </p>
+
+                <p>
+
+                    Generated images are for personal use only.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>
